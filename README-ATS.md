@@ -2,11 +2,11 @@
 
 Senior Full Stack Software Engineer | .NET, Kubernetes/GitOps, AI Integration
 
-[email] | linkedin.com/in/confessore | github.com/confessore | US Citizen – Eligible for Security Clearance
+github.com/confessore | US Citizen – Eligible for Security Clearance
 
 ## Professional Summary
 
-Strategic Full Stack Software Engineer with 10+ years of enterprise software experience, serving as technical lead and architect for a portfolio of 12+ production systems at Lockheed Martin. Designed and built an abstract, program-agnostic test data logging platform, originally delivered for one program and since adopted as the shared solution across multiple programs operating test stations. Sets architecture and delivery standards (Clean Architecture, CQRS, GitOps) for systems used by technicians, engineers, and administrators across Ocala and Orlando and every 1LMX-onboarded business area. Built an AI-powered manufacturing data platform using the Model Context Protocol. Across the portfolio's systems and platforms, handles 1,000+ API calls a day. Owns delivery through a Kubernetes/GitOps pipeline on AWS averaging approximately 15-minute deployments.
+Senior Full Stack Software Engineer and technical lead with 10+ years of enterprise software experience, turning complex operational problems into practical, reusable software. Works directly with customers to understand the problem behind the request, investigate root causes, and validate solutions against real workflows. Owns delivery from discovery and architecture through deployment and support across manufacturing, quality, test data, and equipment calibration.
 
 ## Core Competencies
 
@@ -26,21 +26,21 @@ Technical leadership and system architecture; reusable, program-agnostic platfor
 **Software Dev Analyst, Lockheed Martin** — 2023 to Present
 
 Technical Leadership & Architecture
-- Serve as technical lead and architect across a portfolio of 12+ concurrent production systems spanning manufacturing, data management, test data logging, and equipment calibration domains.
-- Set and enforce architecture standards (Clean Architecture, CQRS/MediatR, MVVM) adopted across the portfolio to keep mission-critical systems maintainable as they scale to new sites and business areas.
-- Work directly with customers and stakeholders to translate business requirements into technical roadmaps, owning each system end to end from design through production.
+- Lead architecture and delivery across a portfolio of production systems supporting technicians, engineers, and administrators.
+- Establish shared architecture standards (Clean Architecture, CQRS/MediatR, MVVM) to keep systems maintainable as requirements evolve.
+- Partner with customers to investigate workflow problems, distinguish symptoms from root causes, and translate findings into practical technical roadmaps.
 
 Key Systems
-- Enterprise Test Data Logging Platform: designed and built an abstract, program-agnostic platform for recording test station data. Originally delivered for one program; its extensible, config-driven design let it be adopted as the shared logging solution across multiple programs operating test stations. Built with Blazor, EF Core, and Clean Architecture.
-- Manufacturing Data Integration & AI Query Platform: aggregates manufacturing data from APRISO (SAP HANA), SAP S/4HANA, and INDYSOFT (IBM Db2) behind a natural-language interface via a Model Context Protocol (MCP) server for shop floor operations. Built with Blazor Server, MCP JSON-RPC, SAP HANA, IBM Db2, and Redis caching.
-- Manufacturing Compliance System: tool placard management, revision tracking, and audit capabilities used across multiple sites. Built with Blazor Server, CQRS/MediatR, Clean Architecture, and S3 storage.
-- Cross-Platform Calibration System: real-time equipment monitoring for technicians, with auto-update capability, deployed as both desktop and web. Built with Avalonia (desktop), Blazor (web), SignalR, and MVVM.
-- Labor Analytics Platform: enterprise data visualization enabling labor hours, labor runtime, and standards-earned reporting. Built with Blazor WebAssembly, EF Core, and OpenID Connect.
+- Enterprise Test Data Logging Platform: turned one program's test-data logging need into a configurable, program-agnostic platform subsequently adopted as a shared solution across multiple programs. Built with Blazor, EF Core, and Clean Architecture.
+- Manufacturing Data Integration & AI Query Platform: built API and natural-language access to enterprise manufacturing data. Partnered with customers to distinguish software issues from upstream data gaps, then delivered customer-validated improvements that simplified investigation and made data-quality issues actionable. Built with Blazor Server, MCP (Model Context Protocol), SQL, and Redis.
+- Manufacturing Compliance System: built tool placard management, revision tracking, and audit capabilities so users can manage compliance records and trace changes across sites. Built with Blazor Server, CQRS/MediatR, Clean Architecture, and S3 storage.
+- Cross-Platform Calibration System: gave technicians real-time equipment monitoring through desktop and web interfaces, with automatic updates to keep deployed clients current. Built with Avalonia, Blazor, SignalR, and MVVM.
+- Labor Analytics Platform: built reporting and visualizations to help users examine labor hours, runtime, and standards earned when assessing operational performance. Built with Blazor WebAssembly, EF Core, and OpenID Connect.
 
 Delivery & Operations
-- Own a GitOps delivery pipeline (GitLab CI, Harbor, ArgoCD) with semantic versioning, deploying to Kubernetes on AWS with an average deployment time of approximately 15 minutes.
-- Serve users across Ocala and Orlando and every business area onboarded to 1LMX, with systems designed to onboard remaining business areas as they migrate.
-- Own production reliability: proactive monitoring and incident response using Splunk and Grafana for systems relied on by dozens to hundreds of users daily.
+- Own versioned delivery to Kubernetes through a GitOps pipeline (GitLab CI, Harbor, ArgoCD).
+- Design reusable systems that support adoption across sites and business areas as operational needs evolve.
+- Support users beyond release through production monitoring, incident response, and customer feedback, using Splunk and Grafana to investigate issues.
 
 ## Education
 
