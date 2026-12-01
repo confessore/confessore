@@ -14,7 +14,7 @@ Technical leadership and system architecture; reusable, program-agnostic platfor
 
 ## Technical Skills
 
-- Languages & Frameworks: C#, .NET, Blazor, Avalonia, Xamarin/MAUI, EF Core, MediatR, SignalR
+- Languages & Frameworks: C#, .NET, Blazor, Avalonia, Xamarin/MAUI, EF Core, SignalR
 - Architecture: Clean Architecture, CQRS, MVVM, plugin/adapter-based platform design
 - Cloud & DevOps: Kubernetes, OpenShift, Palette, Talos, Docker, Podman, Proxmox, GitLab CI, ArgoCD, Harbor, GitOps, AWS S3
 - Data & Integration: SQL, SAP HANA, SAP S/4HANA, IBM Db2, Redis, MCP (Model Context Protocol) JSON-RPC
@@ -27,13 +27,13 @@ Technical leadership and system architecture; reusable, program-agnostic platfor
 
 Technical Leadership & Architecture
 - Lead architecture and delivery across a portfolio of production systems supporting technicians, engineers, and administrators.
-- Establish shared architecture standards (Clean Architecture, CQRS/MediatR, MVVM) to keep systems maintainable as requirements evolve.
+- Establish shared architecture standards (Clean Architecture, CQRS, MVVM) to keep systems maintainable as requirements evolve.
 - Partner with customers to investigate workflow problems, distinguish symptoms from root causes, and translate findings into practical technical roadmaps.
 
 Key Systems
 - Enterprise Test Data Logging Platform: turned one program's test-data logging need into a configurable, program-agnostic platform subsequently adopted as a shared solution across multiple programs. Built with Blazor, EF Core, and Clean Architecture.
 - Manufacturing Data Integration & AI Query Platform: built API and natural-language access to enterprise manufacturing data. Partnered with customers to distinguish software issues from upstream data gaps, then delivered customer-validated improvements that simplified investigation and made data-quality issues actionable. Built with Blazor Server, MCP (Model Context Protocol), SQL, and Redis.
-- Manufacturing Compliance System: built tool placard management, revision tracking, and audit capabilities so users can manage compliance records and trace changes across sites. Built with Blazor Server, CQRS/MediatR, Clean Architecture, and S3 storage.
+- Manufacturing Compliance System: built tool placard management, revision tracking, and audit capabilities so users can manage compliance records and trace changes across sites. Built with Blazor Server, CQRS, Clean Architecture, and S3 storage.
 - Cross-Platform Calibration System: gave technicians real-time equipment monitoring through desktop and web interfaces, with automatic updates to keep deployed clients current. Built with Avalonia, Blazor, SignalR, and MVVM.
 - Labor Analytics Platform: built reporting and visualizations to help users examine labor hours, runtime, and standards earned when assessing operational performance. Built with Blazor WebAssembly, EF Core, and OpenID Connect.
 

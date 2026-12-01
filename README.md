@@ -23,7 +23,7 @@
       <br>
       <strong style="color:#2563eb;">Technical Skills</strong>
       <br>
-        <strong>Languages & Frameworks:</strong> C#, .NET, Blazor, Avalonia, Xamarin/MAUI, EF Core, MediatR, SignalR<br>
+        <strong>Languages & Frameworks:</strong> C#, .NET, Blazor, Avalonia, Xamarin/MAUI, EF Core, SignalR<br>
         <strong>Architecture:</strong> Clean Architecture, CQRS, MVVM, plugin/adapter-based platform design<br>
         <strong>Cloud & DevOps:</strong> Kubernetes, OpenShift, Palette, Talos, Docker, Podman, Proxmox, GitLab CI, ArgoCD, Harbor, GitOps, AWS S3<br>
         <strong>Data & Integration:</strong> SQL, SAP HANA, SAP S/4HANA, IBM Db2, Redis, MCP (Model Context Protocol) JSON-RPC<br>
@@ -68,14 +68,14 @@
       <br>
         <u>Technical Leadership & Architecture</u><br>
         – Lead architecture and delivery across a portfolio of production systems supporting technicians, engineers, and administrators.<br>
-        – Establish shared architecture standards (Clean Architecture, CQRS/MediatR, MVVM) to keep systems maintainable as requirements evolve.<br>
+        – Establish shared architecture standards (Clean Architecture, CQRS, MVVM) to keep systems maintainable as requirements evolve.<br>
         – Partner with customers to investigate workflow problems, distinguish symptoms from root causes, and translate findings into practical technical roadmaps.
       <br>
       <br>
         <u>Key Systems</u><br>
         – <strong>Enterprise Test Data Logging Platform</strong> — turned one program's test-data logging need into a configurable, program-agnostic platform subsequently adopted as a shared solution across multiple programs. <em style="color:#0891b2;">Blazor, EF Core, Clean Architecture</em><br>
         – <strong>Manufacturing Data Integration & AI Query Platform</strong> — built API and natural-language access to enterprise manufacturing data. Partnered with customers to distinguish software issues from upstream data gaps, then delivered customer-validated improvements that simplified investigation and made data-quality issues actionable. <em style="color:#0891b2;">Blazor Server, MCP (Model Context Protocol), SQL, Redis</em><br>
-        – <strong>Manufacturing Compliance System</strong> — built tool placard management, revision tracking, and audit capabilities so users can manage compliance records and trace changes across sites. <em style="color:#0891b2;">Blazor Server, CQRS/MediatR, Clean Architecture, S3 storage</em><br>
+        – <strong>Manufacturing Compliance System</strong> — built tool placard management, revision tracking, and audit capabilities so users can manage compliance records and trace changes across sites. <em style="color:#0891b2;">Blazor Server, CQRS, Clean Architecture, S3 storage</em><br>
         – <strong>Cross-Platform Calibration System</strong> — gave technicians real-time equipment monitoring through desktop and web interfaces, with automatic updates to keep deployed clients current. <em style="color:#0891b2;">Avalonia, Blazor, SignalR, MVVM</em><br>
         – <strong>Labor Analytics Platform</strong> — built reporting and visualizations to help users examine labor hours, runtime, and standards earned when assessing operational performance. <em style="color:#0891b2;">Blazor WebAssembly, EF Core, OpenID Connect</em>
       <br>
