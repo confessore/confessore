@@ -1,12 +1,12 @@
 # Steven Confessore
 
-Senior Full Stack Software Engineer | .NET, Kubernetes/GitOps, AI Integration
+Full Stack Engineer | .NET, Platform Architecture, Technical Leadership
 
 github.com/confessore | US Citizen – Eligible for Security Clearance
 
 ## Professional Summary
 
-Senior Full Stack Software Engineer and technical lead with 10+ years of enterprise software experience, turning complex operational problems into practical, reusable software. Works directly with customers to understand the problem behind the request, investigate root causes, and validate solutions against real workflows. Owns delivery from discovery and architecture through deployment and support across manufacturing, quality, test data, and equipment calibration.
+Full Stack Engineer and technical lead with 10+ years of enterprise software experience, turning complex operational problems into practical, reusable software. Works directly with customers to understand the problem behind the request, investigate root causes, and validate solutions against real workflows. Owns delivery from discovery and architecture through deployment and support across manufacturing, quality, test data, and equipment calibration.
 
 ## Core Competencies
 

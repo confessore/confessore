@@ -2,7 +2,7 @@
 <div style="text-align:center;padding:8px 0;margin-bottom:4px;">
   <h1 style="margin:0;font-size:28px;">Steven Confessore</h1>
   <h2 style="margin:2px 0;font-size:18px;font-weight:normal;color:#555;">
-    Senior Full Stack Software Engineer | .NET · Kubernetes/GitOps · AI Integration
+    Full Stack Engineer | .NET · Platform Architecture · Technical Leadership
   </h2>
   <p style="margin:2px 0;font-size:13px;">
     💻 <a href="https://github.com/confessore">github.com/confessore</a> |
@@ -59,7 +59,7 @@
     <td style="vertical-align:top;width:66%;padding:0 0 0 8px;">
       <strong style="color:#2563eb;">Professional Summary</strong>
       <br>
-        Senior Full Stack Software Engineer and technical lead with 10+ years of enterprise software experience, turning complex operational problems into practical, reusable software. Works directly with customers to understand the problem behind the request, investigate root causes, and validate solutions against real workflows. Owns delivery from discovery and architecture through deployment and support across manufacturing, quality, test data, and equipment calibration.
+        Full Stack Engineer and technical lead with 10+ years of enterprise software experience, turning complex operational problems into practical, reusable software. Works directly with customers to understand the problem behind the request, investigate root causes, and validate solutions against real workflows. Owns delivery from discovery and architecture through deployment and support across manufacturing, quality, test data, and equipment calibration.
       <br>
       <br>
       <strong style="color:#2563eb;">Professional Experience</strong>
