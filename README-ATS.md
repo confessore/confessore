@@ -2,7 +2,7 @@
 
 Full Stack Engineer | .NET, Platform Architecture, Technical Leadership
 
-github.com/confessore | US Citizen – Eligible for Security Clearance
+github.com/confessore
 
 ## Professional Summary
 

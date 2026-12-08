@@ -6,8 +6,7 @@
   </h2>
   <p style="margin:2px 0;font-size:13px;">
     💻 <a href="https://github.com/confessore">github.com/confessore</a> |
-    <a href="resume.pdf">Download PDF</a> |
-    US Citizen – Eligible for Security Clearance
+    <a href="resume.pdf">Download PDF</a>
   </p>
 </div>
 
