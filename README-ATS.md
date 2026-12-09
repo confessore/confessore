@@ -17,7 +17,7 @@ Technical leadership and system architecture; reusable, program-agnostic platfor
 - Languages & Frameworks: C#, .NET, Blazor, Avalonia, Xamarin/MAUI, EF Core, SignalR
 - Architecture: Clean Architecture, CQRS, MVVM, plugin/adapter-based platform design
 - Cloud & DevOps: Kubernetes, OpenShift, Palette, Talos, Docker, Podman, Proxmox, GitLab CI, ArgoCD, Harbor, GitOps, AWS S3
-- Data & Integration: SQL, SAP HANA, SAP S/4HANA, IBM Db2, Redis, MCP (Model Context Protocol) JSON-RPC
+- Data & Integration: SQL, Apriso, SAP HANA, SAP S/4HANA, IBM Db2, Redis, MCP (Model Context Protocol) JSON-RPC
 - Observability: Splunk, Grafana, Tableau
 - Tooling: Git, Linux
 

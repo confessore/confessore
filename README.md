@@ -25,7 +25,7 @@
         <strong>Languages & Frameworks:</strong> C#, .NET, Blazor, Avalonia, Xamarin/MAUI, EF Core, SignalR<br>
         <strong>Architecture:</strong> Clean Architecture, CQRS, MVVM, plugin/adapter-based platform design<br>
         <strong>Cloud & DevOps:</strong> Kubernetes, OpenShift, Palette, Talos, Docker, Podman, Proxmox, GitLab CI, ArgoCD, Harbor, GitOps, AWS S3<br>
-        <strong>Data & Integration:</strong> SQL, SAP HANA, SAP S/4HANA, IBM Db2, Redis, MCP (Model Context Protocol) JSON-RPC<br>
+        <strong>Data & Integration:</strong> SQL, Apriso, SAP HANA, SAP S/4HANA, IBM Db2, Redis, MCP (Model Context Protocol) JSON-RPC<br>
         <strong>Observability:</strong> Splunk, Grafana, Tableau<br>
         <strong>Tooling:</strong> Git, Linux
       <br>
